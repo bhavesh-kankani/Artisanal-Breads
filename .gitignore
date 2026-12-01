@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Environment variables & secrets (covers backend/.env, frontend/.env.local, etc.)
+.env
+.env.*
+!.env.example
+
+# Next.js & build outputs (covers frontend/.next)
+.next/
+out/
+build/
+dist/
+next-env.d.ts
+
+# Vercel
+.vercel
+
+# Logs & caches
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+*.tsbuildinfo
+coverage/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# local development files
+project stuff.md

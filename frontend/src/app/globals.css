@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+/* 1. Artisanal Bakery Theme Tokens (Tailwind v4 @theme) */
+@theme {
+  --color-crust-50: #fffbeb;
+  --color-crust-100: #fef3c7;
+  --color-crust-200: #fde68a;
+  --color-crust-300: #fcd34d;
+  --color-crust-400: #fbbf24;
+  --color-crust-500: #d97706;
+  --color-crust-600: #b45309;
+  --color-crust-700: #92400e;
+  --color-crust-800: #78350f;
+  --color-crust-900: #451a03;
+
+  --color-cream-50: #fafaf9;
+  --color-cream-100: #fefce8;
+  --color-cream-200: #fef9c3;
+  --color-cream-parchment: #fdfbf7;
+
+  --color-charcoal-800: #292524;
+  --color-charcoal-900: #1c1917;
+  --color-charcoal-950: #0c0a09;
+
+  --font-serif: Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* 2. Base Styling */
+:root {
+  --background: #fdfbf7;
+  --foreground: #1c1917;
+}
+
+body {
+  color: var(--foreground);
+  background-color: var(--background);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 3. Subtle Warm Selection Highlight */
+::selection {
+  background-color: #fde68a;
+  color: #78350f;
+}
+
+/* 4. Artisanal Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #fef3c7;
+}
+::-webkit-scrollbar-thumb {
+  background: #d97706;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b45309;
+}
